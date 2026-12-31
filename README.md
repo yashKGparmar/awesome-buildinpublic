@@ -55,6 +55,7 @@
 - [AnotherWrapper](https://anotherwrapper.com/) - AI Starter to generate customizable AI apps. Pick from 10 different templates to launch your startup quickly and start making money
 - [MakerPad](https://makerpad.zapier.com/) - Makerpad teaches anyone how to build their ideas, without writing code.
 - [Marketing Examples](https://marketingexamples.com/) - Website showcasing real-world marketing examples and tips.
+  - [Hecton](https://hecton.pro) -  Monthly product index with built-in discoverability.
 
 ## Star History
 
@@ -71,3 +72,4 @@ Thanks goes to all these wonderful people:
 <a href="https://github.com/birobirobiro/awesome-shadcn-ui/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=johnnybuildsyo/awesome-buildinpublic" />
 </a>
+
